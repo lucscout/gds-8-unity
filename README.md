@@ -15,5 +15,3 @@ Open the root folder in Unity 6 (6000.x, URP).
 ## Credits & References
 - [Catlike Coding – Movement Tutorials](https://catlikecoding.com/unity/tutorials/movement/)
 - Unity Kinematic Character Controller (KCC)
-
-Developed by [Lucas Coutinho](https://lucascoutinho.dev) ❤️.
